@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selfwork Operatori 4</title>
+</head>
+<body>
+
+    <h1>Selfwork Operatori 4</h1>
+
+    <script>
+        let gattiTotali = 23;
+        let gattiPerFila = 5;
+
+        let avanzo = gattiTotali % gattiPerFila;
+        let file = (gattiTotali - avanzo) / gattiPerFila;
+        let gattiMancanti = gattiPerFila - avanzo;
+
+        console.log("Ci sono " + file + " file di gatti e ne mancano " + gattiMancanti + " per una nuova fila, con un avanzo di " + avanzo);
+    </script>
+
+</body>
+</html>
